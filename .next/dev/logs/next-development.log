@@ -1,0 +1,55 @@
+[00:00:06.679] Server  LOG      ✓ Ready in 4.4s
+[00:00:10.167] Server  LOG      ○ Compiling / ...
+[00:00:40.126] Server  WARN     ⚠ Cross origin request detected from 192.168.31.168 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:40.171] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:24.622] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:45.244] Server  LOG      ✓ Compiled in 631ms
+[00:04:17.797] Server  LOG      ✓ Compiled in 515ms
+[00:04:31.868] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:55.859] Server  LOG      ✓ Compiled in 296ms
+[00:05:22.021] Server  LOG      ✓ Compiled in 396ms
+[00:05:54.623] Server  LOG      ✓ Compiled in 429ms
+[00:06:30.184] Server  LOG      ✓ Compiled in 251ms
+[00:06:53.862] Server  LOG      ✓ Compiled in 467ms
+[00:07:15.212] Server  LOG      ✓ Compiled in 454ms
+[00:07:49.824] Server  LOG      ✓ Compiled in 332ms
+[00:13:36.341] Server  LOG      ✓ Compiled in 159ms
+[00:14:03.312] Server  LOG      ✓ Compiled in 125ms
+[00:14:21.484] Server  LOG      ✓ Compiled in 155ms
+[00:14:52.826] Server  LOG      ✓ Compiled in 294ms
+[00:14:58.999] Server  LOG      ✓ Compiled in 200ms
+[00:15:12.701] Server  LOG      ✓ Compiled in 181ms
+[00:15:23.761] Server  LOG      ✓ Compiled in 215ms
+[00:15:29.821] Server  LOG      ✓ Compiled in 192ms
+[00:15:49.366] Server  LOG      ✓ Compiled in 152ms
+[00:19:10.004] Server  LOG      ✓ Compiled in 195ms
+[00:19:26.241] Server  LOG      ✓ Compiled in 173ms
+[00:19:32.320] Server  LOG      ✓ Compiled in 210ms
+[00:19:37.011] Server  LOG      ✓ Compiled in 202ms
+[00:22:53.849] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:24:26.329] Server  LOG      ✓ Compiled in 226ms
+[00:26:18.662] Server  LOG      ✓ Compiled in 135ms
+[00:27:09.323] Server  LOG      ✓ Compiled in 128ms
+[00:27:34.530] Server  LOG      ✓ Compiled in 266ms
+[00:27:51.080] Server  LOG      ✓ Compiled in 174ms
+[00:27:56.523] Server  LOG      ✓ Compiled in 1389ms
+[00:28:03.961] Server  LOG      ✓ Compiled in 174ms
+[00:28:08.371] Server  LOG      ✓ Compiled in 96ms
+[00:28:13.125] Server  LOG      ✓ Compiled in 303ms
+[00:28:24.707] Server  LOG      ✓ Compiled in 116ms
+[00:29:42.349] Server  LOG      ✓ Compiled in 88ms
+[00:30:27.697] Server  LOG      ✓ Compiled in 229ms
+[00:30:33.310] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:30:36.851] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:30:44.009] Server  LOG      ✓ Compiled in 420ms
+[00:30:47.961] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:28.881] Server  LOG      ✓ Compiled in 160ms
+[00:31:32.799] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:35.630] Server  LOG      ✓ Compiled in 216ms
+[00:32:39.079] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:46.486] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:50.878] Server  LOG      ✓ Compiled in 180ms
+[00:32:54.483] Server  LOG      ✓ Compiled in 169ms
+[00:33:40.507] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:36:39.230] Server  LOG      ✓ Compiled in 173ms
