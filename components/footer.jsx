@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer className="bg-foreground text-background py-12 md:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-20 mb-8">
           <div>
             <h4 className="text-lg font-sans font-bold mb-4">SCALVINI</h4>
             <p className="text-background/80 text-sm leading-relaxed">
@@ -28,27 +28,6 @@ export default function Footer() {
               <li>
                 <a href="/about" className="text-background/80 hover:text-background transition">
                   About
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-sans font-bold mb-4">Support</h4>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <a href="#" className="text-background/80 hover:text-background transition">
-                  FAQs
-                </a>
-              </li>
-              <li>
-                <a href="#" className="text-background/80 hover:text-background transition">
-                  Shipping
-                </a>
-              </li>
-              <li>
-                <a href="#" className="text-background/80 hover:text-background transition">
-                  Returns
                 </a>
               </li>
             </ul>

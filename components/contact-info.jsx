@@ -18,7 +18,7 @@ export default function ContactInfo() {
                 <br />
                 123 Design District
                 <br />
-                New York, NY 10001
+                Mumbai, 400077
               </p>
             </div>
 
@@ -26,7 +26,7 @@ export default function ContactInfo() {
               <h3 className="text-lg sm:text-xl font-sans font-bold text-foreground mb-2 sm:mb-3">Phone</h3>
               <p className="text-xs sm:text-base text-foreground">
                 <a href="tel:+1-212-555-0123" className="hover:text-primary transition">
-                  +1 (212) 555-0123
+                  +91 9820422300
                 </a>
               </p>
             </div>

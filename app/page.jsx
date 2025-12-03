@@ -6,13 +6,13 @@ import CustomerReviews from "@/components/customer-reviews"
 import Footer from "@/components/footer"
 
 export default function Home() {
-  return (
-    <main className="bg-background">
-      <Navigation />
-      <HeroCarousel />
-      <BrandInfo />
-      <CustomerReviews />
-      <Footer />
-    </main>
-  )
+    return (
+        <main className="bg-background">
+            <Navigation />
+            <HeroCarousel />
+            <BrandInfo />
+            <CustomerReviews />
+            <Footer />
+        </main>
+    )
 }

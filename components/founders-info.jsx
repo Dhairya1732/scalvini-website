@@ -3,13 +3,13 @@
 export default function FoundersInfo() {
   const founders = [
     {
-      name: "Giovanni Scalvini",
+      name: "Nilesh Chheda",
       role: "Founder & Design Director",
       bio: "With 30 years of experience in furniture design, Giovanni founded Scalvini to merge traditional craftsmanship with modern aesthetics.",
       image: "/professional-portrait-man-businessman.jpg",
     },
     {
-      name: "Isabella Rossi",
+      name: "Shubham Chheda",
       role: "Co-Founder & Operations Lead",
       bio: "Isabella brings 20 years of supply chain expertise and a passion for sustainable luxury. She ensures every piece meets our rigorous standards.",
       image: "/professional-portrait-woman-businesswoman.jpg",
