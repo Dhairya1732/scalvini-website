@@ -5,14 +5,14 @@ export default function FoundersInfo() {
     {
       name: "Nilesh Chheda",
       role: "Founder & Design Director",
-      bio: "With 30 years of experience in furniture design, Giovanni founded Scalvini to merge traditional craftsmanship with modern aesthetics.",
-      image: "/professional-portrait-man-businessman.jpg",
+      bio: "With over 30 years of experience in furniture design, Mr. Nilesh founded Scalvini to merge traditional craftsmanship with modern aesthetics.",
+      image: "/nilesh-chheda.jpeg",
     },
     {
       name: "Shubham Chheda",
       role: "Co-Founder & Operations Lead",
-      bio: "Isabella brings 20 years of supply chain expertise and a passion for sustainable luxury. She ensures every piece meets our rigorous standards.",
-      image: "/professional-portrait-woman-businesswoman.jpg",
+      bio: "Mr. Shubham brings a fresh perspective and a passion for sustainable luxury. He ensures every piece meets our rigorous standards.",
+      image: "/shubham-chheda.jpeg",
     },
   ]
 
@@ -26,7 +26,7 @@ export default function FoundersInfo() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-12">
           {founders.map((founder, index) => (
             <div key={index} className="bg-background rounded-sm overflow-hidden border border-border">
-              <div className="h-60 sm:h-80 overflow-hidden bg-primary/5">
+              <div className="h-60 sm:h-90 overflow-hidden bg-primary/5">
                 <img
                   src={founder.image || "/placeholder.svg"}
                   alt={founder.name}
