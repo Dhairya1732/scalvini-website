@@ -1,0 +1,39 @@
+name: Record Cloudflare deployment
+
+on:
+  check_run:
+    types: [completed]
+
+permissions:
+  deployments: write
+  contents: read
+
+jobs:
+  record:
+    if: >-
+      contains(github.event.check_run.app.name, 'Cloudflare') &&
+      github.event.check_run.check_suite.head_branch == 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Log deployment in GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.check_run.head_sha }}
+          CONCLUSION: ${{ github.event.check_run.conclusion }}
+          LOG_URL: ${{ github.event.check_run.html_url }}
+        run: |
+          ID=$(jq -n --arg sha "$SHA" '{
+              ref: $sha,
+              environment: "production",
+              auto_merge: false,
+              required_contexts: [],
+              description: "Cloudflare Workers build",
+              production_environment: true
+            }' | gh api repos/${{ github.repository }}/deployments --input - --jq .id)
+
+          if [ "$CONCLUSION" = "success" ]; then STATE=success; else STATE=failure; fi
+
+          gh api repos/${{ github.repository }}/deployments/$ID/statuses \
+            -f state="$STATE" \
+            -f environment_url="https://scalvini.in" \
+            -f log_url="$LOG_URL"
