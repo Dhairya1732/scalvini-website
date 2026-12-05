@@ -35,7 +35,7 @@ export default function ContactInfo() {
                         <div className="mb-6 sm:mb-8">
                             <h3 className="text-lg sm:text-xl font-sans font-bold text-foreground mb-2 sm:mb-3">Email</h3>
                             <p className="text-xs sm:text-base text-foreground">
-                                <a href="mailto:info@scalvini.com" className="hover:text-primary transition">
+                                <a href="mailto:hello@scalvini.com" className="hover:text-primary transition">
                                     hello@scalvini.com
                                 </a>
                             </p>
