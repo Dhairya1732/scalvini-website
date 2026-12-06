@@ -15,8 +15,7 @@ export const founders = [
       'Nilesh Chheda brings more than three decades of experience in furniture design to Scalvini. He founded the brand with a clear intent: to bring the discipline of traditional craftsmanship together with the clarity of modern aesthetics.',
       'As Design Director, he shapes the character of every Scalvini piece — the proportions, the curves and the way a sofa invites you to sit — and the craftsmanship philosophy that guides how each design is made.',
     ],
-    // Add a portrait at this path to replace the monogram, e.g. '/images/founders/nilesh-chheda.jpg'
-    image: undefined as string | undefined,
+    image: '/images/founders/nilesh-chheda.jpeg' as string | undefined,
   },
   {
     name: 'Shubham Chheda',
@@ -28,7 +27,7 @@ export const founders = [
       'Shubham Chheda brings a fresh perspective and a passion for sustainable luxury to Scalvini. As Co-Founder and Operations Lead, he oversees how the brand runs — from the workshop floor to the client relationship.',
       'His focus is quality: ensuring that every piece leaving the workshop meets Scalvini’s rigorous standards, and that the brand continues to grow with the same care it puts into its furniture.',
     ],
-    image: undefined as string | undefined,
+    image: '/images/founders/shubham-chheda.jpeg' as string | undefined,
   },
 ]
 

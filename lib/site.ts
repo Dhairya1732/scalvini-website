@@ -4,9 +4,9 @@ export const site = {
   description:
     'Scalvini is a premium Indian furniture brand crafting contemporary sofas, lounge chairs and occasional furniture in its own manufacturing workshop.',
   address: {
-    lines: ['Office No. 17, Savani Apartments', 'Rajawadi, M. G. Road', 'Ghatkopar (E), Mumbai 400077'],
+    lines: ['Office No. 17, Savani Apartments', 'Rajawadi, M. G. Road', 'Ghatkopar (E), Mumbai - 400077'],
     mapUrl:
-      'https://www.google.com/maps/search/?api=1&query=Savani+Apartments+Rajawadi+M.+G.+Road+Ghatkopar+East+Mumbai+400077',
+      'https://maps.app.goo.gl/EdeLnRu4otwNdSmA7',
   },
   phones: [
     { display: '+91 70457 54545', href: 'tel:+917045754545' },
