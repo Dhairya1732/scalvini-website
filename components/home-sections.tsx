@@ -193,10 +193,10 @@ export function ScalviniDifference() {
 
 export function ProductShowcase() {
   const picks = [
-    'moroso-pebble-rubble-sofa',
-    'tarash-rounded-arm-lounge-chair',
-    'smile-ring-base-pouffe',
-    'mobileria-three-seater-sofa-with-rounded-arm-ends',
+    'milano-3-seater-sofa',
+    'amalfi-lounge-armchair',
+    'stresa-lounge-armchair',
+    'verona-l-shaped-sectional',
   ]
     .map(getProduct)
     .filter(Boolean) as Product[]
