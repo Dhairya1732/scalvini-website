@@ -4,8 +4,9 @@ import { useState, type FormEvent } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { Check } from 'lucide-react'
 import { buttonClasses } from '@/components/button-link'
+import { Turnstile } from '@/components/turnstile'
 import { products } from '@/lib/products'
-import { enquiryEndpoint, whatsappLink } from '@/lib/site'
+import { enquiryEndpoint, turnstileSiteKey, whatsappLink } from '@/lib/site'
 import { cn } from '@/lib/utils'
 
 type Fields = { name: string; phone: string; email: string; product: string; message: string }
@@ -43,6 +44,9 @@ export function EnquiryForm() {
   const [errors, setErrors] = useState<Errors>({})
   const [status, setStatus] = useState<Status>('idle')
   const [honeypot, setHoneypot] = useState('')
+  const [token, setToken] = useState<string | null>(null)
+  const [resetKey, setResetKey] = useState(0)
+  const [captchaError, setCaptchaError] = useState(false)
 
   const update = (key: keyof Fields) => (e: { target: { value: string } }) => {
     setFields((f) => ({ ...f, [key]: e.target.value }))
@@ -58,18 +62,25 @@ export function EnquiryForm() {
       document.getElementById(`enquiry-${first}`)?.focus()
       return
     }
+    if (turnstileSiteKey && !token) {
+      setCaptchaError(true)
+      return
+    }
     setStatus('submitting')
     try {
       const res = await fetch(enquiryEndpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...fields, company: honeypot }),
+        body: JSON.stringify({ ...fields, company: honeypot, turnstileToken: token }),
       })
       const data = (await res.json().catch(() => null)) as { ok?: boolean } | null
       if (!res.ok || !data?.ok) throw new Error('Submission failed')
       setStatus('success')
     } catch {
       setStatus('error')
+      // Turnstile tokens are single-use, so get a fresh one before the next attempt.
+      setToken(null)
+      setResetKey((k) => k + 1)
     }
   }
 
@@ -121,6 +132,24 @@ export function EnquiryForm() {
         <label htmlFor="enquiry-company">Company</label>
         <input id="enquiry-company" tabIndex={-1} autoComplete="off" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} />
       </div>
+    
+    {turnstileSiteKey && (
+        <div className="flex flex-col gap-2">
+          <Turnstile
+            siteKey={turnstileSiteKey}
+            resetKey={resetKey}
+            onToken={(t) => {
+              setToken(t)
+              if (t) setCaptchaError(false)
+            }}
+          />
+          {captchaError && (
+            <p role="alert" className="text-sm text-destructive">
+              Please complete the verification above.
+            </p>
+          )}
+        </div>
+      )}
 
       {status === 'error' && (
         <div id="enquiry-error" role="alert" className="border border-destructive/40 bg-destructive/5 p-5 text-sm leading-relaxed text-destructive">

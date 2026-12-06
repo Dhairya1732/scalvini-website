@@ -36,3 +36,7 @@ export function whatsappLink(message: string) {
 }
 
 export const enquiryEndpoint = process.env.NEXT_PUBLIC_ENQUIRY_ENDPOINT ?? '/api/enquiry'
+
+// Cloudflare Turnstile site key. This value is public by design (the secret key never goes in the repo).
+// Leave empty to disable the widget. Paste the key from the Turnstile dashboard here.
+export const turnstileSiteKey = '0x4AAAAAAGjCmXI-eCdz7w47'

@@ -5,6 +5,7 @@ interface Env {
   ASSETS: { fetch(request: Request): Promise<Response> }
   DB?: { prepare(query: string): D1Statement }
   RESEND_API_KEY?: string
+  TURNSTILE_SECRET?: string
   ALLOWED_ORIGINS: string
   ENQUIRY_TO: string
   ENQUIRY_FROM: string
@@ -55,6 +56,15 @@ async function handleEnquiry(request: Request, env: Env): Promise<Response> {
   if ('errors' in result) return json({ ok: false, errors: result.errors }, 422, cors)
   const enquiry = result.data
 
+  // Turnstile: only enforced once TURNSTILE_SECRET is set, so the code can be deployed first.
+  if (env.TURNSTILE_SECRET) {
+    const token = typeof body.turnstileToken === 'string' ? body.turnstileToken : ''
+    const ip = request.headers.get('CF-Connecting-IP') ?? ''
+    if (!(await verifyTurnstile(token, env.TURNSTILE_SECRET, ip))) {
+      return json({ ok: false, error: 'Verification failed' }, 403, cors)
+    }
+  }
+
   if (!env.DB && !env.RESEND_API_KEY) {
     return json({ ok: false, error: 'Enquiry storage is not configured' }, 503, cors)
   }
@@ -74,6 +84,21 @@ async function handleEnquiry(request: Request, env: Env): Promise<Response> {
   }
 
   return json({ ok: true }, 200, cors)
+}
+
+async function verifyTurnstile(token: string, secret: string, ip: string): Promise<boolean> {
+  if (!token || token.length > 2048) return false
+  const form = new FormData()
+  form.append('secret', secret)
+  form.append('response', token)
+  if (ip) form.append('remoteip', ip)
+  try {
+    const res = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: form })
+    const data = (await res.json()) as { success?: boolean }
+    return data.success === true
+  } catch {
+    return false // fail closed
+  }
 }
 
 function validate(body: Record<string, unknown>): { data: Enquiry } | { errors: string[] } {
