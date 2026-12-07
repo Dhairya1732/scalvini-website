@@ -13,8 +13,8 @@ export const site = {
     mapUrl: 'https://maps.app.goo.gl/vLpoUH8FcdPC4QW66',
   },
   phones: [
-    { display: '+91 70457 54545', href: 'tel:+919594261829' },
-    { display: '+91 95942 61829', href: 'tel:+919029961829' },
+    { display: '+91 95942 61829', href: 'tel:+919594261829' },
+    { display: '+91 90299 61829', href: 'tel:+919029961829' },
   ],
   emails: ['hello@scalvini.in', 'shubham.c@scalvini.in', 'nilesh.c@scalvini.in'],
   whatsappNumber: '919594261829',
@@ -24,7 +24,9 @@ export const site = {
     { days: 'Sunday', time: 'Closed' },
   ],
   // Add the official profile URLs here; only entries listed are rendered.
-  socials: [] as { label: string; href: string }[],
+  socials: [
+    { label: 'Instagram', href: 'https://www.instagram.com/scalvini.in/' }
+  ] as { label: string; href: string }[],
 }
 
 export const navigation = [

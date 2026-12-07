@@ -34,7 +34,7 @@ export const founders = [
 export const testimonials = [
   {
     quote:
-      'The Moroso sectional is absolutely amazing. The finishing and material quality totally top class. My clients always get very impressed.',
+      'The Trento sectional is absolutely amazing. The finishing and material quality totally top class. My clients always get very impressed.',
     name: 'Tanya Bhide',
     detail: 'Architect, Mumbai',
   },
@@ -46,7 +46,7 @@ export const testimonials = [
   },
   {
     quote:
-      'I have never felt so comfortable at my home before! The Roma Lounge Chair is now my favourite furniture. And Customer service was wonderful.',
+      'I have never felt so comfortable at my home before! The Amalfi Lounge Chair is now my favourite furniture. And Customer service was wonderful.',
     name: 'Darshana Thakur',
     detail: 'Homeowner, Bengaluru',
   },

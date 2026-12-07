@@ -7,7 +7,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-secondary">
       <div className="mx-auto grid max-w-[1440px] gap-14 px-5 py-16 md:grid-cols-12 md:px-10 md:py-20">
-        <div className="flex flex-col gap-6 md:col-span-4">
+        <div className="flex flex-col gap-6 md:col-span-3">
           <Logo className="w-44" />
           <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
             Premium sofas and furniture crafted with modern design and timeless elegance — designed and made in our
@@ -30,23 +30,32 @@ export function SiteFooter() {
           <FooterLink href="/contact">Contact Us</FooterLink>
         </FooterColumn>
 
-        <FooterColumn title="Visit & Contact" className="md:col-span-4">
-          <address className="text-sm not-italic leading-relaxed text-muted-foreground">
-            <span className="mb-1 block text-xs uppercase tracking-[0.18em]">Office</span>
-            <a href={site.address.mapUrl} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
-              {site.address.lines.map((line) => (
-                <span key={line} className="block">
-                  {line}
-                </span>
-              ))}
-            </a>
-            <span className="mb-1 mt-4 block text-xs uppercase tracking-[0.18em]">Factory · Visitors welcome</span>
-            <a href={site.factoryAddress.mapUrl} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
-              {site.factoryAddress.lines.map((line) => (
-                <span key={line} className="block">{line}</span>
-              ))}
-            </a>
+        <FooterColumn title="Visit" className="md:col-span-3">
+          <address className="flex flex-col gap-5 text-sm not-italic leading-relaxed text-muted-foreground">
+            <div>
+              <span className="mb-1 block text-xs uppercase tracking-[0.18em]">Office</span>
+              <a href={site.address.mapUrl} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
+                {site.address.lines.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </a>
+            </div>
+            <div>
+              <span className="mb-1 block text-xs uppercase tracking-[0.18em]">Factory · Visitors welcome</span>
+              <a href={site.factoryAddress.mapUrl} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
+                {site.factoryAddress.lines.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </a>
+            </div>
           </address>
+        </FooterColumn>
+
+        <FooterColumn title="Contact" className="md:col-span-2">
           {site.phones.map((p) => (
             <FooterLink key={p.href} href={p.href}>
               {p.display}
