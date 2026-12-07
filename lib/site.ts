@@ -4,15 +4,19 @@ export const site = {
   description:
     'Scalvini is a premium Indian furniture brand crafting contemporary sofas, lounge chairs and occasional furniture in its own manufacturing workshop.',
   address: {
-    lines: ['Office No. 17, Savani Apartments', 'Rajawadi, M. G. Road', 'Ghatkopar (E), Mumbai - 400077'],
+    lines: ['Office No. 17, Savani Apartments', 'Rajawadi Naka, M. G. Road', 'Ghatkopar (E), Mumbai - 400077'],
     mapUrl:
       'https://maps.app.goo.gl/EdeLnRu4otwNdSmA7',
   },
+  factoryAddress: {
+    lines: ['Aadeshwar Enterprise, A-24', 'Harihar Complex, Mankoli Naka', 'Dapode, Bhiwandi, Thane - 421302'],
+    mapUrl: 'https://maps.app.goo.gl/vLpoUH8FcdPC4QW66',
+  },
   phones: [
-    { display: '+91 70457 54545', href: 'tel:+917045754545' },
-    { display: '+91 95942 61829', href: 'tel:+919594261829' },
+    { display: '+91 70457 54545', href: 'tel:+919594261829' },
+    { display: '+91 95942 61829', href: 'tel:+919029961829' },
   ],
-  emails: ['hello@scalvini.in'],
+  emails: ['hello@scalvini.in', 'shubham.c@scalvini.in', 'nilesh.c@scalvini.in'],
   whatsappNumber: '919594261829',
   hours: [
     { days: 'Monday – Friday', time: '9:00 AM – 6:00 PM' },

@@ -5,6 +5,7 @@ import { Reveal } from '@/components/reveal'
 import { Eyebrow, SectionHeading } from '@/components/section-heading'
 import { FinalCta, PageIntro } from '@/components/shared-sections'
 import { factoryStills } from '@/lib/content'
+import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: 'Our Manufacturing',
@@ -112,6 +113,23 @@ export default function ManufacturingPage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section aria-label="Visit the factory" className="mx-auto max-w-[1440px] px-5 pb-24 md:px-10">
+      <div className="flex flex-col gap-4 border-t border-border pt-12 md:max-w-xl">
+          <h2 className="font-serif text-3xl">Visit our factory</h2>
+          <p className="text-muted-foreground">
+          See how your furniture is made. Visitors are welcome at our Bhiwandi workshop.
+          </p>
+          <address className="not-italic leading-relaxed">
+          {site.factoryAddress.lines.map((l) => (
+              <span key={l} className="block">{l}</span>
+          ))}
+          </address>
+          <a href={site.factoryAddress.mapUrl} target="_blank" rel="noopener noreferrer" className="w-fit border-b border-current pb-0.5 text-sm hover:text-primary">
+          Open in Maps
+          </a>
+      </div>
       </section>
 
       <FinalCta />

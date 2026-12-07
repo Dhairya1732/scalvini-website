@@ -27,13 +27,23 @@ export default function ContactPage() {
         </div>
 
         <aside className="flex flex-col gap-10 md:col-span-4 md:col-start-9">
-          <ContactBlock title="Visit">
+          <ContactBlock title="Visit our office">
             <address className="not-italic leading-relaxed">
               {site.address.lines.map((l) => (
                 <span key={l} className="block">{l}</span>
               ))}
             </address>
             <a href={site.address.mapUrl} target="_blank" rel="noopener noreferrer" className="w-fit border-b border-current pb-0.5 text-sm hover:text-primary">
+              Open in Maps
+            </a>
+          </ContactBlock>
+          <ContactBlock title="Visit our factory">
+            <address className="not-italic leading-relaxed">
+              {site.factoryAddress.lines.map((l) => (
+              <span key={l} className="block">{l}</span>
+              ))}
+            </address>
+            <a href={site.factoryAddress.mapUrl} target="_blank" rel="noopener noreferrer" className="w-fit border-b border-current pb-0.5 text-sm hover:text-primary">
               Open in Maps
             </a>
           </ContactBlock>

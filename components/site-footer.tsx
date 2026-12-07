@@ -32,11 +32,18 @@ export function SiteFooter() {
 
         <FooterColumn title="Visit & Contact" className="md:col-span-4">
           <address className="text-sm not-italic leading-relaxed text-muted-foreground">
+            <span className="mb-1 block text-xs uppercase tracking-[0.18em]">Office</span>
             <a href={site.address.mapUrl} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
               {site.address.lines.map((line) => (
                 <span key={line} className="block">
                   {line}
                 </span>
+              ))}
+            </a>
+            <span className="mb-1 mt-4 block text-xs uppercase tracking-[0.18em]">Factory · Visitors welcome</span>
+            <a href={site.factoryAddress.mapUrl} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
+              {site.factoryAddress.lines.map((line) => (
+                <span key={line} className="block">{line}</span>
               ))}
             </a>
           </address>
