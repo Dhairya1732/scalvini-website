@@ -61,8 +61,16 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       </nav>
 
       <section className="mx-auto grid max-w-[1440px] gap-12 px-5 py-10 md:grid-cols-12 md:px-10 md:py-14">
-        <div className="relative aspect-[4/5] overflow-hidden bg-secondary md:col-span-7 md:aspect-auto md:min-h-[78svh] animate-in fade-in duration-1000">
-          <Image src={product.image} alt={product.name} fill priority sizes="(min-width: 768px) 58vw, 100vw" className="object-cover" />
+        <div className="bg-secondary md:col-span-7 md:sticky md:top-24 md:self-start animate-in fade-in duration-1000">
+        <Image
+            src={product.image}
+            alt={product.name}
+            width={1600}
+            height={1000}
+            priority
+            sizes="(min-width: 768px) 58vw, 100vw"
+            className="h-auto w-full"
+        />
         </div>
 
         <div className="flex flex-col gap-10 md:col-span-5 md:py-6 md:pl-6">

@@ -11,7 +11,7 @@ import { featuredCollections, getProduct, type Product } from '@/lib/products'
 export function Hero() {
   return (
     <section aria-labelledby="hero-title" className="relative">
-      <div className="relative aspect-[4/5] w-full overflow-hidden sm:aspect-[16/10] md:h-[calc(100svh-5rem)] md:min-h-[600px] md:aspect-auto">
+      <div className="relative aspect-[4/3] w-full overflow-hidden sm:aspect-[16/10] md:h-[calc(100svh-5rem)] md:min-h-[600px] md:aspect-auto">
         <Image
           src="/images/hero-living.jpg"
           alt="A curved ivory Scalvini sofa and lounge chair in a stone-walled living room overlooking an olive garden"
@@ -64,7 +64,7 @@ export function FeaturedCollections() {
       </div>
       <div className="grid gap-6 md:grid-cols-12">
         <Reveal className="md:col-span-7">
-          <CollectionTile collection={first} className="aspect-[4/5] md:aspect-auto md:h-full md:min-h-[640px]" />
+          <CollectionTile collection={first} className="aspect-[4/3] md:aspect-auto md:h-full md:min-h-[640px]" />
         </Reveal>
         <div className="flex flex-col gap-6 md:col-span-5">
           {rest.map((c, i) => (
@@ -213,19 +213,19 @@ export function ProductShowcase() {
           </Reveal>
         </div>
         <div className="grid gap-x-8 gap-y-16 md:grid-cols-12">
-          <Reveal className="md:col-span-7">
-            <ProductCard product={picks[0]} aspect="aspect-[5/4]" sizes="(min-width: 768px) 58vw, 100vw" />
+          <Reveal className="md:col-span-7 md:mt-16">
+            <ProductCard product={picks[0]} aspect="aspect-[2/1]" sizes="(min-width: 768px) 58vw, 100vw" />
           </Reveal>
-          <Reveal className="md:col-span-4 md:col-start-9 md:mt-32" delay={120}>
-            <ProductCard product={picks[1]} sizes="(min-width: 768px) 33vw, 100vw" />
+          <Reveal className="md:col-span-4 md:col-start-9" delay={120}>
+            <ProductCard product={picks[1]} aspect="aspect-[4/5]" sizes="(min-width: 768px) 33vw, 100vw" />
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{picks[1].tagline}</p>
           </Reveal>
           <Reveal className="md:col-span-4 md:col-start-2">
-            <ProductCard product={picks[2]} sizes="(min-width: 768px) 33vw, 100vw" />
+            <ProductCard product={picks[2]} aspect="aspect-[1/1]" sizes="(min-width: 768px) 33vw, 100vw" />
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{picks[2].tagline}</p>
           </Reveal>
-          <Reveal className="md:col-span-6 md:col-start-7 md:-mt-24" delay={120}>
-            <ProductCard product={picks[3]} aspect="aspect-[4/3]" sizes="(min-width: 768px) 50vw, 100vw" />
+          <Reveal className="md:col-span-6 md:col-start-7 md:mt-12" delay={120}>
+            <ProductCard product={picks[3]} aspect="aspect-[5/2]" sizes="(min-width: 768px) 50vw, 100vw" />
           </Reveal>
         </div>
       </div>

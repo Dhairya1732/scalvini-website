@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils'
 export function ProductCard({
   product,
   className,
-  aspect = 'aspect-[4/5]',
+  aspect = 'aspect-[3/2]',
   sizes = '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
 }: {
   product: Product

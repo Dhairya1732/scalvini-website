@@ -16,7 +16,7 @@ export const site = {
     { display: '+91 95942 61829', href: 'tel:+919594261829' },
     { display: '+91 90299 61829', href: 'tel:+919029961829' },
   ],
-  emails: ['hello@scalvini.in', 'shubham.c@scalvini.in', 'nilesh.c@scalvini.in'],
+  emails: ['hello@scalvini.in'],
   whatsappNumber: '919594261829',
   hours: [
     { days: 'Monday – Friday', time: '9:00 AM – 6:00 PM' },
